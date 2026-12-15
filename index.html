@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сауна «Парфенон» в Омске — круглосуточный банный комплекс на ул. Берёзовая, 9</title>
+  <meta name="description" content="Круглосуточная сауна и банный комплекс «Парфенон» в Омске (ул. Берёзовая, 9). Тематические залы «Греция», «Русский», «Бордель», тёплый бассейн, кедровая купель, SPA-ванна, беседка с мангалом. Рейтинг 4.9 в 2ГИС.">
+  <meta name="theme-color" content="#111113">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Сауна Парфенон — на главную">
+        <span class="logo__emblem" aria-hidden="true">❖</span>
+        <span class="logo__text">
+          <span class="logo__title">ПАРФЕНОН</span>
+          <span class="logo__sub">банный комплекс · 24/7</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#halls" class="nav__link">Залы и цены</a></li>
+          <li><a href="#gallery" class="nav__link">Галерея</a></li>
+          <li><a href="#services" class="nav__link">Допуслуги</a></li>
+          <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+        <div class="nav__mobile-actions">
+          <a href="tel:+73812243804" class="btn btn--outline btn--full">+7 (3812) 24-38-04</a>
+          <button type="button" class="btn btn--primary btn--full js-open-booking" data-hall="Греция">Забронировать зал</button>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+73812243804" class="header__phone" aria-label="Позвонить в сауну Парфенон">
+          <span class="header__phone-icon" aria-hidden="true">☎</span>
+          <span>+7 (3812) 24-38-04</span>
+        </a>
+        <a href="tel:+73812243804" class="btn btn--gold-sm header__call-btn">Позвонить</a>
+        <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img src="voda.png" alt="Бассейн с античными фресками в зале Греция сауны Парфенон" class="hero__img">
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__badge reveal">
+          <span class="hero__stars" aria-hidden="true">★★★★★</span>
+          <span><strong>4.9</strong> в 2ГИС · 255 отзывов</span>
+          <span class="hero__dot" aria-hidden="true">•</span>
+          <span>Круглосуточно 24/7</span>
+        </div>
+
+        <h1 class="hero__title reveal">
+          Сауна «Парфенон»<br>
+          <span class="hero__title-accent">в Омске</span>
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          Три атмосферных тематических зала с тёплым бассейном, жаркой русской и финской парной с вениками, кедровой бочкой, SPA-ванной и беседкой с мангалом на ул. Берёзовая, 9.
+        </p>
+
+        <div class="hero__cta reveal">
+          <button type="button" class="btn btn--primary btn--lg js-open-booking" data-hall="Греция">
+            Забронировать зал
+          </button>
+          <a href="#halls" class="btn btn--outline btn--lg">
+            Посмотреть залы
+          </a>
+        </div>
+
+        <div class="hero__meta reveal">
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Адрес</span>
+            <span class="hero__meta-value">ул. Берёзовая, 9 (1 этаж)</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Стоимость</span>
+            <span class="hero__meta-value">от 1 000 ₽ / час</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Компании</span>
+            <span class="hero__meta-value">до 16 гостей</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits" id="benefits">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Почему выбирают нас</span>
+          <h2 class="section__title">Комфортный отдых без компромиссов</h2>
+        </div>
+
+        <div class="benefits__grid">
+          <article class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M8 11V6a3 3 0 0 1 6 0v1"/><path d="M16 11V8"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Тёплый бассейн и SPA</h3>
+            <p class="benefit-card__text">Чистая вода комфортной температуры без резкого запаха хлора, кедровая купель и джакузи.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 3 4 5 4 8a4 4 0 1 1-8 0c0-3 2-5 4-8Z"/><path d="M5 19h14"/><path d="M7 22h10"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Жаркие парные с веником</h3>
+            <p class="benefit-card__text">Русская баня и финская сауна. В залах «Греция» и «Русский» можно париться с вениками.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10h18M5 10v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/><path d="M8 6V4m4 2V3m4 3V4"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Можно со своей едой</h3>
+            <p class="benefit-card__text">Большие столы, аудио- и видеоаппаратура, Wi-Fi, а также уютная беседка с мангалом во дворе.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3 class="benefit-card__title">24/7 и своя парковка</h3>
+            <p class="benefit-card__text">Принимаем гостей круглосуточно без выходных. Тихое место в районе Областной больницы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Halls & Pricing Section -->
+    <section class="section halls" id="halls">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <span class="section__eyebrow">Залы и тарифы</span>
+            <h2 class="section__title">Выберите свой формат отдыха</h2>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Фильтр залов">
+            <button type="button" class="tab is-active" data-filter="all" role="tab" aria-selected="true">Все зоны</button>
+            <button type="button" class="tab" data-filter="company" role="tab" aria-selected="false">Для компаний</button>
+            <button type="button" class="tab" data-filter="intimate" role="tab" aria-selected="false">Для 2–4 гостей</button>
+            <button type="button" class="tab" data-filter="outdoor" role="tab" aria-selected="false">Мангальная зона</button>
+          </div>
+        </div>
+
+        <div class="halls__grid" id="hallsGrid">
+          <!-- Hall 1: Greece -->
+          <article class="hall-card reveal" data-category="company">
+            <div class="hall-card__media">
+              <img src="zall.png" alt="Зал Греция с бассейном и античной росписью" loading="lazy">
+              <span class="hall-card__badge">Хит для компаний</span>
+            </div>
+            <div class="hall-card__body">
+              <div class="hall-card__top">
+                <h3 class="hall-card__title">Зал «Греция»</h3>
+                <span class="hall-card__capacity">до 12–16 гостей</span>
+              </div>
+              <p class="hall-card__desc">
+                Просторный светлый зал в античном стиле с фресками, большим тёплым бассейном с подогревом и жаркой парной, где можно париться с веником.
+              </p>
+              <ul class="hall-card__features">
+                <li>Тёплый бассейн с фильтрацией</li>
+                <li>Парная (разрешены веники)</li>
+                <li>Банкетный стол, TV, аудио, Wi-Fi</li>
+                <li>Комната отдыха</li>
+              </ul>
+              <div class="hall-card__prices">
+                <div class="price-box">
+                  <span class="price-box__days">Пн — Чт</span>
+                  <strong class="price-box__val">1 700 ₽/час</strong>
+                </div>
+                <div class="price-box">
+                  <span class="price-box__days">Пт — Вс</span>
+                  <strong class="price-box__val">1 800 ₽/час</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn--primary btn--full js-open-booking" data-hall="Греция">
+                Забронировать «Грецию»
+              </button>
+            </div>
+          </article>
+
+          <!-- Hall 2: Russian -->
+          <article class="hall-card reveal" data-category="company">
+            <div class="hall-card__media">
+              <img src="bany.png" alt="Зал Русский в стиле сруба и камня" loading="lazy">
+              <span class="hall-card__badge">Аутентичный сруб</span>
+            </div>
+            <div class="hall-card__body">
+              <div class="hall-card__top">
+                <h3 class="hall-card__title">Зал «Русский»</h3>
+                <span class="hall-card__capacity">до 8–12 гостей</span>
+              </div>
+              <p class="hall-card__desc">
+                Атмосферный номер из натурального дерева и дикого камня с большой кедровой бочкой-купелью, дубовым столом и традиционной парной.
+              </p>
+              <ul class="hall-card__features">
+                <li>Русская парная (можно с веником)</li>
+                <li>Большая кедровая бочка-купель</li>
+                <li>Массивный дубовый стол</li>
+                <li>Комната отдыха, TV, Wi-Fi</li>
+              </ul>
+              <div class="hall-card__prices">
+                <div class="price-box">
+                  <span class="price-box__days">Пн — Чт</span>
+                  <strong class="price-box__val">1 300 ₽/час</strong>
+                </div>
+                <div class="price-box">
+                  <span class="price-box__days">Пт — Вс</span>
+                  <strong class="price-box__val">1 500 ₽/час</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn--primary btn--full js-open-booking" data-hall="Русский">
+                Забронировать «Русский»
+              </button>
+            </div>
+          </article>
+
+          <!-- Hall 3: Bordel -->
+          <article class="hall-card reveal" data-category="intimate">
+            <div class="hall-card__media">
+              <img src="zaxx.png" alt="Зал Бордель с джакузи и мозаикой" loading="lazy">
+              <span class="hall-card__badge">SPA-формат</span>
+            </div>
+            <div class="hall-card__body">
+              <div class="hall-card__top">
+                <h3 class="hall-card__title">Зал «Бордель»</h3>
+                <span class="hall-card__capacity">до 4 гостей</span>
+              </div>
+              <p class="hall-card__desc">
+                Камерный стилизованный номер для пары или небольшой компании. Главная особенность — глубокая гидромассажная SPA-ванна и уютная парная.
+              </p>
+              <ul class="hall-card__features">
+                <li>Глубокая SPA-ванна / джакузи</li>
+                <li>Финская парная</li>
+                <li>Приватная зона отдыха</li>
+                <li>Аудиосистема и подсветка</li>
+              </ul>
+              <div class="hall-card__prices">
+                <div class="price-box">
+                  <span class="price-box__days">Пн — Чт</span>
+                  <strong class="price-box__val">от 1 000 ₽/час</strong>
+                </div>
+                <div class="price-box">
+                  <span class="price-box__days">Пт — Вс</span>
+                  <strong class="price-box__val">1 400 ₽/час</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn--primary btn--full js-open-booking" data-hall="Бордель">
+                Забронировать «Бордель»
+              </button>
+            </div>
+          </article>
+
+          <!-- Zone 4: Gazebo -->
+          <article class="hall-card reveal" data-category="outdoor company">
+            <div class="hall-card__media">
+              <img src="holl.png" alt="Деревянная беседка с мангалом" loading="lazy">
+              <span class="hall-card__badge">Свежий воздух</span>
+            </div>
+            <div class="hall-card__body">
+              <div class="hall-card__top">
+                <h3 class="hall-card__title">Беседка с мангалом</h3>
+                <span class="hall-card__capacity">для компании</span>
+              </div>
+              <p class="hall-card__desc">
+                Крытая деревянная беседка с массивным столом и мангальной зоной — отличное дополнение к бане для шашлыка и отдыха на свежем воздухе.
+              </p>
+              <ul class="hall-card__features">
+                <li>Массивный деревянный стол</li>
+                <li>Мангальная зона рядом</li>
+                <li>Защита от ветра и осадков</li>
+                <li>Удобно совмещать с любым залом</li>
+              </ul>
+              <div class="hall-card__prices">
+                <div class="price-box price-box--single">
+                  <span class="price-box__days">Аренда беседки</span>
+                  <strong class="price-box__val">~1 000 ₽</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn--outline btn--full js-open-booking" data-hall="Беседка с мангалом">
+                Уточнить и забронировать
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="halls__note reveal">
+          * При превышении базовой вместимости номера предусмотрена доплата около 200 ₽ за каждого дополнительного гостя. Точную стоимость на конкретное время уточняйте у администратора.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Атмосфера комплекса</span>
+          <h2 class="section__title">Реальные интерьеры залов</h2>
+        </div>
+
+        <div class="gallery__grid">
+          <button type="button" class="gallery__item gallery__item--wide reveal js-lightbox" data-src="voda.png" data-caption="Бассейн с античными фресками в зале «Греция»">
+            <img src="voda.png" alt="Бассейн в зале Греция" loading="lazy">
+            <span class="gallery__caption">Зал «Греция» · Бассейн</span>
+          </button>
+
+          <button type="button" class="gallery__item reveal js-lightbox" data-src="bany.png" data-caption="Зал «Русский» — отделка камнем и деревом, вход в парную">
+            <img src="bany.png" alt="Зал Русский и парная" loading="lazy">
+            <span class="gallery__caption">Зал «Русский» · Парная</span>
+          </button>
+
+          <button type="button" class="gallery__item reveal js-lightbox" data-src="bannyy.png" data-caption="Большая кедровая купель в зале «Русский»">
+            <img src="bannyy.png" alt="Кедровая купель" loading="lazy">
+            <span class="gallery__caption">Кедровая купель</span>
+          </button>
+
+          <button type="button" class="gallery__item reveal js-lightbox" data-src="zaxx.png" data-caption="Зал «Бордель» — глубокая SPA-ванна и финская парная">
+            <img src="zaxx.png" alt="Зал Бордель со SPA-ванной" loading="lazy">
+            <span class="gallery__caption">Зал «Бордель» · SPA</span>
+          </button>
+
+          <button type="button" class="gallery__item reveal js-lightbox" data-src="zall.png" data-caption="Просторная зона бассейна в зале «Греция»">
+            <img src="zall.png" alt="Интерьер зала Греция" loading="lazy">
+            <span class="gallery__caption">Зона отдыха «Греция»</span>
+          </button>
+
+          <button type="button" class="gallery__item gallery__item--wide reveal js-lightbox" data-src="holl.png" data-caption="Деревянная беседка с мангальной зоной">
+            <img src="holl.png" alt="Беседка с мангалом" loading="lazy">
+            <span class="gallery__caption">Беседка на свежем воздухе</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Offers Section -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow">Дополнительно и акции</span>
+          <h2 class="section__title">Всё для полноценного банного дня</h2>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <span class="service-card__tag">Аксессуары</span>
+            <h3 class="service-card__title">Веники и банный текстиль</h3>
+            <p class="service-card__text">В наличии берёзовые и дубовые веники, простыни, полотенца и одноразовые тапочки, чтобы не везти лишнее с собой.</p>
+            <div class="service-card__price">Простыни, тапочки, веники — на ресепшене</div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tag">Без наценок</span>
+            <h3 class="service-card__title">Своя еда и напитки</h3>
+            <p class="service-card__text">Вы можете принести любимые блюда, закуски и напитки с собой или воспользоваться мангальной зоной во дворе.</p>
+            <div class="service-card__price">Без пробкового сбора</div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__tag">Уют</span>
+            <h3 class="service-card__title">Чай и зона отдыха</h3>
+            <p class="service-card__text">Ароматный горячий чай после парной, удобные комнаты отдыха, ТВ и музыкальное сопровождение в каждом зале.</p>
+            <div class="service-card__price">Wi-Fi бесплатно для гостей</div>
+          </article>
+
+          <article class="service-card service-card--accent reveal">
+            <span class="service-card__tag">Выгода</span>
+            <h3 class="service-card__title">Именинникам и по купонам</h3>
+            <p class="service-card__text">Периодически действуют спецпредложения на посещение и праздничные условия для дней рождения и компаний.</p>
+            <div class="service-card__price">Уточняйте при бронировании по телефону</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <span class="section__eyebrow">Отзывы гостей из 2ГИС</span>
+            <h2 class="section__title">Что говорят посетители</h2>
+          </div>
+
+          <div class="rating-summary">
+            <div class="rating-summary__score">4.9</div>
+            <div class="rating-summary__info">
+              <div class="rating-summary__stars" aria-label="Рейтинг 4.9 из 5">★★★★★</div>
+              <div class="rating-summary__count">355 оценок · 255 отзывов в 2ГИС</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <div>
+                <h3 class="review-card__author">Сергей Орлов</h3>
+                <span class="review-card__meta">Постоянный гость · 2ГИС</span>
+              </div>
+              <span class="review-card__stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-card__text">
+              «3 раз посещаю данный банный комплекс, одно из лучших мест, советую, буду посещать, спасибо вам!»
+            </p>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <div>
+                <h3 class="review-card__author">Гость комплекса</h3>
+                <span class="review-card__meta">Зал «Греция» · 2ГИС</span>
+              </div>
+              <span class="review-card__stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-card__text">
+              «Сегодня отдыхали в сауне в номере Греция, очень всё понравилось, всё чисто, аккуратно. Приедем к вам еще отдохнуть. Спасибо!»
+            </p>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <div>
+                <h3 class="review-card__author">Гость комплекса</h3>
+                <span class="review-card__meta">Зал «Русский» · 2ГИС</span>
+              </div>
+              <span class="review-card__stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-card__text">
+              «Отличное место для отдыха. Решили съездить в сауну недалеко от дома, нашлось это замечательное место! Номер "Русский" — это как музей средневековья, респект тем людям, кто подошел к этому делу с душой.»
+            </p>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <div>
+                <h3 class="review-card__author">Компания друзей</h3>
+                <span class="review-card__meta">День рождения · Отзывы</span>
+              </div>
+              <span class="review-card__stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-card__text">
+              «Были на дне рождении друга, нам очень понравилась сауна. Чисто, уютно, сауна прекрасная, пахнет чистотой, жарко. Большой стол… Вода в бассейне чистая, без ядреного запаха хлорки, теплая.»
+            </p>
+          </article>
+        </div>
+
+        <div class="reviews__footer reveal">
+          <a href="https://2gis.ru/omsk/firm/70000001019185121" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+            Читать все отзывы в 2ГИС ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="contacts__grid">
+          <div class="contacts__info reveal">
+            <span class="section__eyebrow">Контакты и как добраться</span>
+            <h2 class="section__title">Ждём вас круглосуточно</h2>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-item__label">Адрес</span>
+                <p class="contact-item__value">г. Омск, ул. Берёзовая, 9 (1 этаж)</p>
+                <span class="contact-item__hint">Центральный округ · ориентир — остановка «Областная больница»</span>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__label">Телефон для бронирования</span>
+                <div class="contact-item__phone-row">
+                  <a href="tel:+73812243804" class="contact-item__phone">+7 (3812) 24-38-04</a>
+                  <button type="button" class="copy-btn" id="copyPhoneBtn" data-copy="+73812243804">Скопировать</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__label">Режим работы</span>
+                <p class="contact-item__value">Ежедневно, круглосуточно (24/7)</p>
+                <span class="contact-item__hint">Парковка для гостей рядом со входом</span>
+              </div>
+            </div>
+
+            <div class="contacts__actions">
+              <a href="https://2gis.ru/omsk/firm/70000001019185121" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                Построить маршрут в 2ГИС ↗
+              </a>
+              <button type="button" class="btn btn--outline js-open-booking" data-hall="Греция">
+                Оставить заявку
+              </button>
+            </div>
+          </div>
+
+          <div class="contacts__map reveal">
+            <div class="map-card">
+              <div class="map-card__grid-bg" aria-hidden="true"></div>
+              <div class="map-card__pin">
+                <span class="map-card__pulse"></span>
+                <span class="map-card__marker">❖</span>
+              </div>
+              <div class="map-card__overlay">
+                <span class="map-card__badge">2ГИС · Омск</span>
+                <h3 class="map-card__title">Сауна «Парфенон»</h3>
+                <p class="map-card__addr">ул. Берёзовая, 9, 1 этаж</p>
+                <p class="map-card__coords">55.016° N, 73.308° E · р-н Областной больницы</p>
+                <a href="https://2gis.ru/omsk/firm/70000001019185121" target="_blank" rel="noopener noreferrer" class="btn btn--gold-sm">
+                  Открыть карту в 2ГИС ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__title">ПАРФЕНОН</span>
+        <p class="footer__copy">Банный комплекс в Омске · ул. Берёзовая, 9 · Круглосуточно</p>
+      </div>
+      <div class="footer__links">
+        <a href="#halls">Залы</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#services">Допуслуги</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="tel:+73812243804">+7 (3812) 24-38-04</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Call / Book Bar -->
+  <div class="mobile-bar" aria-label="Быстрые действия">
+    <a href="tel:+73812243804" class="mobile-bar__call">Позвонить</a>
+    <button type="button" class="mobile-bar__book js-open-booking" data-hall="Греция">Забронировать</button>
+  </div>
+
+  <!-- Booking Modal -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" hidden>
+    <div class="modal__backdrop js-close-modal"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close js-close-modal" aria-label="Закрыть окно">✕</button>
+
+      <div class="modal__content" id="bookingFormWrap">
+        <span class="section__eyebrow">Бронирование</span>
+        <h2 class="modal__title" id="bookingTitle">Забронировать зал</h2>
+        <p class="modal__subtitle">Выберите зал и удобное время — мы подтвердим бронь по телефону.</p>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-group">
+            <label for="hallSelect">Зал</label>
+            <select id="hallSelect" name="hall" required>
+              <option value="Греция">Зал «Греция» (до 16 гостей · 1 700–1 800 ₽/ч)</option>
+              <option value="Русский">Зал «Русский» (до 12 гостей · 1 300–1 500 ₽/ч)</option>
+              <option value="Бордель">Зал «Бордель» (до 4 гостей · от 1 000 ₽/ч)</option>
+              <option value="Беседка с мангалом">Беседка с мангалом (~1 000 ₽)</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingDate">Дата</label>
+              <input type="date" id="bookingDate" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="bookingTime">Время</label>
+              <input type="time" id="bookingTime" name="time" value="19:00" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guestCount">Гостей</label>
+              <input type="number" id="guestCount" name="guests" min="1" max="20" value="6" required>
+            </div>
+            <div class="form-group">
+              <label for="guestName">Ваше имя</label>
+              <input type="text" id="guestName" name="name" placeholder="Например, Алексей" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guestPhone">Телефон</label>
+            <input type="tel" id="guestPhone" name="phone" placeholder="+7 (___) ___-__-__" required>
+          </div>
+
+          <div class="form-group">
+            <label for="guestComment">Пожелания (веники, беседка, длительность)</label>
+            <textarea id="guestComment" name="comment" rows="2" placeholder="Например: на 3 часа, нужен дубовый веник"></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn--primary btn--full btn--lg">Отправить заявку</button>
+        </form>
+      </div>
+
+      <div class="modal__success" id="bookingSuccess" hidden>
+        <div class="modal__success-icon" aria-hidden="true">✓</div>
+        <h2 class="modal__title">Заявка принята!</h2>
+        <p class="modal__subtitle" id="bookingSummaryText"></p>
+        <p class="modal__hint">Для мгновенного подтверждения вы также можете позвонить администратору напрямую:</p>
+        <div class="modal__success-actions">
+          <a href="tel:+73812243804" class="btn btn--primary btn--full">Позвонить +7 (3812) 24-38-04</a>
+          <button type="button" class="btn btn--outline btn--full js-close-modal">Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <div class="lightbox__backdrop js-close-lightbox"></div>
+    <button type="button" class="lightbox__close js-close-lightbox" aria-label="Закрыть фото">✕</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Предыдущее фото">‹</button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lightboxImg" class="lightbox__img">
+      <figcaption id="lightboxCaption" class="lightbox__caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Следующее фото">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
